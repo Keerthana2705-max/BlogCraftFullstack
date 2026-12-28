@@ -90,12 +90,3 @@ The application includes pages for viewing blog posts, reading individual articl
 
 The expected outcome is a functional and user-friendly Blog Editor web application that enables users to read, create, publish, and manage blog posts efficiently. The application will provide organized navigation, authentication, and basic content management features.
 
-## 7. Week 2 Deliverable
-
-- Plan and document the application pages.
-- Define the purpose and functionality of each page.
-- Identify the main features of the Blog Editor.
-- Create the documentation file `Week2_planning.md` inside the `docs` folder.
-
-
-```
